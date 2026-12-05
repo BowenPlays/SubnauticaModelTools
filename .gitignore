@@ -11,3 +11,5 @@ UnityExporter/*.sln
 UnityExporter/Assets/NativeAssets/
 UnityExporter/Assets/NativeAssets.meta
 **/prefab-catalogue.json
+/UnityExporter/Assets/GunControlRoom
+UnityExporter/Assets/GunControlRoom.meta
