@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+**/Library/
+**/Temp/
+**/Logs/
+**/UserSettings/
+**/.vs/
+**/*.csproj.user
+UnityExporter/*.csproj
+UnityExporter/*.sln
+UnityExporter/Assets/NativeAssets/
+UnityExporter/Assets/NativeAssets.meta
+**/prefab-catalogue.json
